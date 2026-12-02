@@ -1,0 +1,20 @@
+id,description,filterable,salesforce_name
+submission_id,ID,FALSE,Assay: ID
+submission_title,Assay name,TRUE,Assay: Assay Name
+manufacturer,Manufacturer,TRUE,Company/Institution Name: Organisation Name
+permalink,Website,FALSE,Company/Institution Name: Website
+country,Country,TRUE,Company/Institution Name: Country
+stage_of_development,Stage of development,TRUE,Stage of Development
+disease_target,Disease Target,TRUE,Disease Target
+target_pathogen,Target Pathogen,TRUE,Target Pathogen
+regulatory_status,Regulatory status,TRUE,Regulatory Approval
+type_of_technology,Type of technology,TRUE,Type of Technology
+technology principle,Technology principle,TRUE,Technology principle
+test_format,Test format,TRUE,Test Format
+target_analyte,Target analyte,TRUE,Target Analyte(s)
+lab_vs_poc,Lab vs POC,TRUE,Lab vs. POC
+validated_sample_types,Validated sample types,TRUE,Validated Sample Types
+assay_target,Assay target,TRUE,Assay Target
+serovar_subtype,Species,TRUE,Serovar subtype
+support,Support,TRUE,Support
+support_remark,Support Remark,TRUE,Support Remark
