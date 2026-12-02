@@ -72,6 +72,6 @@ jobs:
         uses: peter-evans/create-pull-request@v4
         with:
           commit-message: "[GHA] update from salesforce"
-          assignees: findanna
+          assignees: juanvallarta
           delete-branch: true
           branch: preview-ebola
