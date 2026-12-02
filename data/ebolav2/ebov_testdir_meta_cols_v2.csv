@@ -4,6 +4,7 @@ submission_title,Assay name,TRUE,Assay: Assay Name
 manufacturer,Manufacturer,TRUE,Company/Institution Name: Organisation Name
 permalink,Website,FALSE,Company/Institution Name: Website
 country,Country,TRUE,Company/Institution Name: Country
+region,Region,TRUE,Company/Institution Name: WHO Region
 stage_of_development,Stage of development,TRUE,Stage of Development
 disease_target,Disease Target,TRUE,Disease Target
 target_pathogen,Target Pathogen,TRUE,Target Pathogen
