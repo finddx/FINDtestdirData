@@ -58,8 +58,8 @@ data <-
   mutate(across(everything(), ~na_if(., "-"))) |>
   rename(name = country) |>
   fuzzyjoin::regex_left_join(country_map, by = c("name" = "regex"), ignore_case = TRUE) |>
-  select(-name, -alpha3, -regex, -continent) |>
-  # rename(region = continent) |>
+  select(-name, -alpha3, -regex, -region) |>
+  rename(region = continent) |>
   mutate(permalink = extract_link(permalink))|>
   mutate(permalink = if_else(startsWith(permalink, "http"), permalink, paste0("https://", permalink))) |>
   relocate(submission_id, .before = submission_title)
