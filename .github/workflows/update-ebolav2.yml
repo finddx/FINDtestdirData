@@ -13,7 +13,7 @@ name: Update Ebola Test directory Data V2
 on:
   workflow_dispatch:
   schedule:
-    - cron:  '0 8 * * *'
+    - cron:  '0 11 * * *'
 
 env:
     GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
@@ -46,7 +46,7 @@ jobs:
 
       - name: Installing packages
         run: |
-          Rscript -e "install.packages(c('remotes', 'stringi'), type = 'source')"
+          Rscript -e "install.packages(c('remotes', 'stringi', 'salesforcer'), type = 'source')"
           Rscript -e "remotes::install_github('finddx/shinyfind')"
           Rscript -e 'install.packages(c("fuzzyjoin", "countrycode"), repos = "https://packagemanager.rstudio.com/cran/__linux__/focal/latest")'
 
